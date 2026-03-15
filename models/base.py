@@ -1,0 +1,9 @@
+"""Base SQLAlchemy declarative class for all ORM models."""
+
+from sqlalchemy.orm import DeclarativeBase
+
+
+class Base(DeclarativeBase):
+    """Shared declarative base for the application's ORM entities."""
+
+    pass
